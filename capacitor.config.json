@@ -1,0 +1,10 @@
+{
+  "appId": "com.royalrummy.club",
+  "appName": "Royal Rummy Club",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#060a12",
+    "allowMixedContent": true
+  }
+}

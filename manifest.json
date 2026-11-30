@@ -1,0 +1,9 @@
+{
+  "name": "Royal Rummy Club",
+  "short_name": "Royal Rummy",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#060a12",
+  "theme_color": "#f59e0b"
+}
